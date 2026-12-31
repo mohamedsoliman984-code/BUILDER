@@ -1,12 +1,173 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>موقعي الجديد</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تمور فاخرة للتصدير | B2B</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1f1b16;
+      --muted: #665d52;
+      --accent: #7a4b1e;
+      --accent-dark: #563312;
+      --border: #e6dfd5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--accent-dark); text-decoration: none; }
+    .nav-links { display: flex; gap: 20px; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--text); font-size: 0.95rem; }
+    .hero { padding: 64px 0 48px; }
+    .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.25; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 640px; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    section { padding: 48px 0; }
+    h2 { font-size: 1.5rem; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: var(--accent-dark); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    form {
+      display: grid;
+      gap: 12px;
+      max-width: 560px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font: inherit;
+      background: #fff;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 32px;
+    }
+  </style>
 </head>
 <body>
-  <h1>موقعي الجديد</h1>
-  <img src="https://placehold.co/600x400?text=Preview" alt="صورة الموقع">
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">اسم العلامة</a>
+      <ul class="nav-links">
+        <li><a href="#products">الأصناف</a></li>
+        <li><a href="#specs">المواصفات</a></li>
+        <li><a href="#rfq">طلب عرض سعر</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>توريد وتصدير التمور الفاخرة للأسواق الدولية</h1>
+        <p>تغليف مخصص (Private Label)، شهادات جودة وتصدير، وشحن بحري وجوي منتظم للعملاء والموزعين.</p>
+        <a class="btn" href="#rfq">اطلب كتالوج وعرض سعر</a>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <h2>الأصناف الأساسية</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>مجدول ملكي</h3>
+            <p>فرز تصديري، درجات حجم واضحة، وتعبئة كرتونية أو علب هدايا.</p>
+          </article>
+          <article class="card">
+            <h3>سكري القصيم</h3>
+            <p>مناسب للتوزيع التجاري وسلاسل الإمداد مع ثبات في التخزين.</p>
+          </article>
+          <article class="card">
+            <h3>عجوة المدينة</h3>
+            <p>خيارات تعبئة متنوعة للأسواق الخليجية والدولية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs">
+      <div class="container">
+        <h2>جاهزية التصدير</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>التغليف والملصقات</h3>
+            <p>دعم العلامة الخاصة والبيانات الغذائية حسب بلد الوصول.</p>
+          </div>
+          <div class="card">
+            <h3>الوثائق والشحن</h3>
+            <p>شهادة منشأ، فحص جودة، وتنسيق حاويات مبردة أو جافة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rfq">
+      <div class="container">
+        <h2>طلب عرض سعر (RFQ)</h2>
+        <form id="rfq-form">
+          <input type="text" name="company" placeholder="اسم الشركة / الجهة" required />
+          <input type="email" name="email" placeholder="البريد الإلكتروني للعمل" required />
+          <input type="text" name="country" placeholder="دولة وميناء الوصول" required />
+          <select name="product">
+            <option value="majdool">مجدول</option>
+            <option value="sukkari">سكري</option>
+            <option value="ajwa">عجوة</option>
+          </select>
+          <textarea name="notes" rows="4" placeholder="الكمية المطلوبة، نوع العبوة، وموعد التسليم"></textarea>
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 جميع الحقوق محفوظة — جاهز للربط مع نموذج استقبال الطلبات.</div>
+  </footer>
+
+  <script>
+    document.getElementById("rfq-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("تم تسجيل الطلب محلياً — اربط هذا النموذج بـ Webhook أو Worker لاستقباله.");
+    });
+  </script>
 </body>
 </html>
