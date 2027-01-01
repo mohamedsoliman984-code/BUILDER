@@ -1,6 +1,6 @@
 const PRODUCT_VALUES = new Set([
-  "majdool", "sukkari", "ajwa", "date-syrup", "date-sugar",
-  "chopped-dates", "date-paste", "date-extract", "date-powder",
+  "whole-dates", "date-paste", "date-syrup", "date-sugar",
+  "date-extract", "date-powder", "private-label",
 ]);
 const UNIT_VALUES = new Set(["kg", "ton", "container"]);
 const FIELD_LIMITS = {
