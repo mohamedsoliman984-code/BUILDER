@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "builder",
+  "name": "my-html-builder",
   "main": "worker.js",
   "compatibility_date": "2027-01-01",
   "assets": {
@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "builder-db",
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "83f56831-675e-453a-9229-b90e2d2e40e8"
     }
   ]
 }
